@@ -1,0 +1,1 @@
+.tape{--s:clamp(12px,2.5vw,40px);flex:none;height:clamp(14px,3vmin,36px);background:repeating-linear-gradient(-45deg,#facc15 0 var(--s),#06307f var(--s) calc(var(--s) * 2))}

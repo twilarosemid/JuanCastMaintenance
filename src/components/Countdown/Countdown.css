@@ -1,0 +1,8 @@
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(6px,1.2vw,18px);margin-top:2.5vh}
+.countdown div{padding:2vh 2px;border:1.5px solid #dce7fb;border-radius:18px;background:#fff;color:#2e55a3}
+.countdown strong{display:block;font-size:clamp(1.4rem,min(3.4vw,6vh),3.2rem);font-weight:800;font-variant-numeric:tabular-nums}
+.countdown span{font-size:clamp(.65rem,1vw,.9rem);font-weight:700;color:#66728a}
+.countdown .minutes{color:#5aa5dd}
+.countdown .seconds{border-color:#ffe58a;background:#fffbee;color:#e9a23b}
+.countdown .seconds span{color:#a8581c}
+.done{font-weight:800}
